@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mc’s Homebakes</title>
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><b class="script">Mc’s Homebakes</b><div><a href="#menu" data-cur="Yum">Menu</a><a href="#about" data-cur="Hi">Who we are</a><a href="#gallery" data-cur="Peek">Cakes</a><a href="#love" data-cur="Aww">Reviews</a><a href="#order" data-cur="Order">Order</a></div></nav>
+
+<section class="hero" data-bg="#FFE3DC" id="top">
+  <div class="heroblob">
+    <span class="pill">Taking orders this week</span>
+    <div class="logo">🎂</div>
+    <h1 id="wm" class="script" aria-label="Mc’s Homebakes">Mc’s Homebakes</h1>
+    <p>From our hearts to your tummy</p>
+    <a class="btn" href="#order" data-cur="Order">Order a cake</a>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div id="k1">Freshly baked ✿ Small batches ✿ Freshly baked ✿ Small batches ✿ Freshly baked ✿ Small batches ✿ Freshly baked ✿</div></div>
+
+<section data-bg="#E98C98" id="stats"><div class="wrap">
+  <h2 style="color:#fff">Baked with love</h2>
+  <!-- change these numbers to the real ones -->
+  <div class="stats">
+    <div class="stat"><b data-n="500" data-plus="1">0</b><span>cakes delivered</span></div>
+    <div class="stat"><b data-n="300" data-plus="1">0</b><span>happy customers</span></div>
+    <div class="stat"><b data-n="20" data-plus="1">0</b><span>flavours to pick from</span></div>
+    <div class="stat"><b data-n="100">0</b><span>% homemade</span></div>
+  </div>
+</div></section>
+
+<section data-bg="#FFE3DC" id="menu"><div class="wrap">
+  <h2>The menu</h2>
+  <div class="blob">
+    <div class="cols">
+      <div><h3 class="script" style="font-size:3.4rem">Cakes</h3>
+        <span class="price">½ kg ₹750</span> <span class="price">1 kg ₹1500</span>
+        <div class="chips" id="cakeChips"></div></div>
+      <div><h3 class="script" style="font-size:3.4rem">Premium</h3>
+        <span class="price">₹1700 · minimum 1 kg</span>
+        <div class="chips" id="premChips"></div>
+        <p style="margin-top:20px">Bento cakes are available too. Message us for flavours and prices.</p></div>
+    </div>
+    <a class="btn" id="pdf" href="#" target="_blank" rel="noopener" data-cur="Open">See the full menu card</a>
+  </div>
+</div></section>
+
+<div class="band b2" aria-hidden="true"><div id="k2">Made with love ✿ Best with chai ✿ Made with love ✿ Best with chai ✿ Made with love ✿ Best with chai ✿ Made with love ✿</div></div>
+
+<section data-bg="#DCC7F0" id="about"><div class="wrap">
+  <h2>Who we are</h2>
+  <div class="about">
+    <div class="portrait"><div>👩‍🍳<small>Add mom’s photo here</small></div></div>
+    <div>
+      <p>Mc’s Homebakes started in a home kitchen, with one mixing bowl and a lot of birthdays to bake for.</p><br>
+      <p>Every cake is made to order in small batches, so nothing sits on a shelf. Tell us the flavour, the date and what to write on top, and we handle the rest.</p>
+      <p class="sign script">Mc</p>
+      <p style="opacity:.7">Replace this with mom’s own story and signature.</p>
+    </div>
+  </div>
+</div></section>
+
+<section data-bg="#BDE8D4" id="gallery"><div class="wrap">
+  <h2>Cakes we’ve made</h2>
+  <p style="margin-bottom:20px">Drag the polaroids. Tap one to flip it.</p>
+  <div class="wall" id="wall"></div>
+</div></section>
+
+<section data-bg="#F7B7BF" id="love"><div class="wrap">
+  <h2>Sweet words</h2>
+  <p>What customers say about our cakes.</p></div>
+  <div class="rev">
+    <div class="card"><div class="stars">★★★★★</div><p>Everyone at the party asked who made the cake. Soft, fresh and not too sweet.</p><small>Priya · Chennai · sample review</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>Delivered right on time and it looked exactly like the picture I sent.</p><small>Karthik · sample review</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>The Tres Leches disappeared in ten minutes. We are ordering again.</p><small>Divya · sample review</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>Made a bento cake for my sister with a last minute request. Thank you!</p><small>Anitha · sample review</small></div>
+  </div>
+</section>
+
+<section data-bg="#FFE3DC" id="order"><div class="wrap">
+  <h2>Order ticket</h2>
+  <p style="margin-bottom:20px">Fill this in and WhatsApp opens with your order already typed.</p>
+  <div class="ticket">
+    <div class="row">
+      <label>Type<select id="oType"><option value="cake">Cake</option><option value="premium">Premium cake (1 kg minimum)</option><option value="bento">Bento cake</option></select></label>
+      <label>Flavour<input id="oFlav" list="fl" placeholder="Type or pick a flavour"><datalist id="fl"></datalist></label>
+    </div>
+    <div class="row">
+      <label>Size<select id="oSize"><option value="½ kg">½ kg</option><option value="1 kg">1 kg</option><option value="other">Other (tell us on WhatsApp)</option></select></label>
+      <label>Needed on<input type="date" id="oDate"></label>
+    </div>
+    <div class="row">
+      <label>Your name<input id="oName" placeholder="Priya"></label>
+      <label>Message on the cake<input id="oMsg" placeholder="Happy Birthday Appa"></label>
+    </div>
+    <label class="check"><input type="checkbox" id="oEgg"> Eggless</label>
+    <div class="sum" id="sum"></div>
+    <a class="btn" id="send" href="#" target="_blank" rel="noopener" data-cur="Send" style="text-align:center">Send on WhatsApp</a>
+  </div>
+</div></section>
+
+<footer>
+  <h2 class="script" style="color:var(--peach)">Mc’s Homebakes</h2>
+  <p style="margin:10px 0 22px">New bakes and offers on Instagram</p>
+  <a class="btn" href="https://www.instagram.com/mc_homebakes" target="_blank" rel="noopener" data-cur="Follow">@mc_homebakes</a>
+  <a class="btn" id="wa2" href="#" target="_blank" rel="noopener" data-cur="Chat">WhatsApp us</a>
+</footer>
+<div id="ring" aria-hidden="true"></div>
+
+<script src="script.js"></script></body></html>
